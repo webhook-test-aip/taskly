@@ -5,17 +5,6 @@ from argparse import ArgumentParser
 from datetime import datetime
 from inspect import signature
 from pathlib import Path
-from typing import (
-    Annotated,
-    Callable,
-    Literal,
-    Optional,
-    TypeAlias,
-    TypedDict,
-    Union,
-    get_args,
-    get_origin,
-)
 
 from tabulate import tabulate
 
